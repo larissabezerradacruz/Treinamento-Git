@@ -2,15 +2,13 @@
 
 
 
-\- \[ ] Fazer o Fork do repositório
+\- \[ ] Preparar ambiente
 
-\- \[ ] Clonar o repositório
+\- \[ ] Criar branch develop
 
-\- \[ ] Criar a branch develop
+\- \[ ] Desenvolver feature
 
-\- \[ ] Criar uma branch de feature
+\- \[ ] Fazer commits pequenos e descritivos
 
-\- \[ ] Fazer commits com mensagens descritivas
-
-\- \[ ] Enviar a branch para o repositório remoto
+\- \[ ] Resolver conflito de merge
 
