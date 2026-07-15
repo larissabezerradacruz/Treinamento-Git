@@ -8,3 +8,9 @@
 
 \- \[ ] Criar a branch develop
 
+\- \[ ] Criar uma branch de feature
+
+\- \[ ] Fazer commits com mensagens descritivas
+
+\- \[ ] Enviar a branch para o repositório remoto
+
