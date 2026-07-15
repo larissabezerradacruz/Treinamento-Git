@@ -1,3 +1,10 @@
 # Lista de tarefas
 
-Ainda não há tarefas cadastradas.
+
+
+\- \[ ] Fazer o Fork do repositório
+
+\- \[ ] Clonar o repositório
+
+\- \[ ] Criar a branch develop
+
